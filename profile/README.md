@@ -24,4 +24,4 @@ OKS runs as a **modular monolith** (Node.js, Fastify, PostgreSQL) for request/re
 
 ## About
 
-OKS is built by **Smaller Circle** — [smallercircle.com](https://smallercircle.com/).
+OKS is built by **smallercircle** — [smallercircle.com](https://smallercircle.com/).
